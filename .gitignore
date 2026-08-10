@@ -1,0 +1,14 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test`
+*.test
+
+# Output of the Go coverage tool
+coverage.out
+
+# Go build cache
+/.cache/
